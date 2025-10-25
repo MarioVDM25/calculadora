@@ -1,4 +1,5 @@
 def sumar(a, b):
+    print("Sumando números:", a, "y", b)
     return a + b
 
 def dividir(a, b):
